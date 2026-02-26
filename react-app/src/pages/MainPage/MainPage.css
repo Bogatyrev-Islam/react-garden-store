@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.main-page-container {
+  padding: 70px 30px;
+  position: relative;
+  width: 100%;
+  height: 600px;
+}
+.main-page-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.main-page-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.main-page-content h1 {
+  font-size: 96px;
+}
+
+.main-page-content button {
+  width: 218px;
+}
+
+.categories-cont {
+  margin: 70px 0px;
+  padding: 0px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.categories-cont-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.categories-cont-title hr {
+  flex-grow: 1;
+  height: 1px;
+  background: #dddddd;
+}
+.categories-cont-button {
+  padding: 8px 16px;
+  background: none;
+  border: 1px solid #dddddd;
+  color: #8b8b8b;
+}
+.categories-cont-button:hover {
+  color: white;
+}
+.category-card-home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 316px;
+  height: 350px;
+  text-align: center;
+}
+.category-card-home:hover {
+  transform: scale(1.03);
+}
+.categories-cont .categories-list {
+  display: flex;
+  align-items: center;
+}
+
+.discount-cont {
+  display: flex;
+  height: 486px;
+  border-radius: 10px;
+  background-color: #0b710b;
+  margin: 70px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+  padding-bottom: 0px;
+}
+.discount-cont h1 {
+  text-align: center;
+  color: white;
+}
+.discount-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 32px;
+  align-items: center;
+}
+.discount-grid img {
+  width: 748px;
+}
+.discount-form {
+  width: 516px;
+  height: 296px;
+  gap: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.discount-form input {
+  padding: 16px 32px;
+  font-size: 1em;
+  background: none;
+  color: white;
+}
+.discount-form input::placeholder {
+  color: white;
+}
+.discount-form button {
+  margin-top: 16px;
+}

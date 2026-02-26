@@ -1,0 +1,81 @@
+.product-page {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 32px;
+  margin: 70px 0px;
+  padding: 0px 30px;
+}
+.page-image {
+  border-radius: 10px;
+  width: 780px;
+  height: 572px;
+  object-fit: cover;
+}
+.page-content {
+  width: 548px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.page-title {
+  margin: 0px;
+  font-size: 40px;
+  font-weight: 600;
+}
+.price-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+}
+.discount {
+  font-size: 40px;
+  text-decoration: line-through;
+  opacity: 70%;
+}
+.price-percent {
+  background-color: #339933;
+  color: white;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+.description-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.amount-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.amount {
+  width: 200px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.amount-button {
+  background: none;
+  border: 1px solid #dddddd;
+  color: black;
+  width: 58px;
+}
+.page-button {
+  width: 316px;
+}
+.amount-button:hover {
+  color: rgb(255, 255, 255);
+}
+.description-title {
+  margin: 0px;
+}
+.page-description {
+  margin: 0px;
+  font-size: 16px;
+  opacity: 70%;
+}

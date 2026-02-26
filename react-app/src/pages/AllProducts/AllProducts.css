@@ -1,0 +1,26 @@
+.all-products {
+  margin: 70px 0px;
+  padding: 0px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.filters {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+  font-weight: 600;
+}
+.filter {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+.products-box {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}

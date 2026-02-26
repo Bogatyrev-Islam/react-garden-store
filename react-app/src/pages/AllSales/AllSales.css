@@ -1,0 +1,7 @@
+.all-sales {
+  margin: 70px 0px;
+  padding: 0px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
